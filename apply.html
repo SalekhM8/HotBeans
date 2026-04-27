@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Apply | Hot Beans Web</title>
+  <meta name="description" content="Apply to join Hot Beans Web. A short online form. We read every application." />
+  <link rel="icon" type="image/png" href="assets/logo.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header class="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="brand">
+        <img src="assets/logo.png" alt="Hot Beans Web logo" />
+        <span>Hot Beans Web</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="trainees.html">Trainees</a>
+        <a href="jobs.html">Jobs</a>
+        <a href="courses.html">Courses</a>
+        <a href="apply.html" class="nav-cta active">Apply</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Open menu"><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container reveal">
+        <p class="meta">Application</p>
+        <h1>Tell us a bit<br>about you.</h1>
+        <p class="lead">It takes about ten minutes. There is no covering letter. We ask for the few things we actually need to assess your application, and nothing else.</p>
+      </div>
+    </section>
+
+    <section class="tight">
+      <div class="container" style="max-width: 880px;">
+        <div class="form-wrap reveal">
+          <div class="form-success" role="status" aria-live="polite">
+            Thanks for getting in touch. We have your application and we will reply within five working days.
+          </div>
+
+          <form id="applicationForm" novalidate>
+            <div class="form-grid">
+
+              <div class="field">
+                <label for="firstName">First name</label>
+                <input id="firstName" name="firstName" type="text" data-required autocomplete="given-name" placeholder="Jane" />
+                <span class="err">Please add your first name.</span>
+              </div>
+
+              <div class="field">
+                <label for="lastName">Last name</label>
+                <input id="lastName" name="lastName" type="text" data-required autocomplete="family-name" placeholder="Stewart" />
+                <span class="err">Please add your last name.</span>
+              </div>
+
+              <div class="field">
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" data-required autocomplete="email" placeholder="jane@example.com" />
+                <span class="err">Please add a valid email address.</span>
+              </div>
+
+              <div class="field">
+                <label for="phone">Phone (optional)</label>
+                <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="07000 000000" />
+                <span class="hint">We only call if we cannot reach you by email.</span>
+              </div>
+
+              <div class="field">
+                <label for="role">Role you are applying for</label>
+                <select id="role" name="role" data-required>
+                  <option value="">Choose a role</option>
+                  <option value="junior-frontend">Junior front end developer</option>
+                  <option value="junior-fullstack">Junior full stack developer</option>
+                  <option value="junior-wordpress">Junior WordPress developer</option>
+                  <option value="apprentice">Web developer apprentice (Level 4)</option>
+                </select>
+                <span class="err">Please pick a role.</span>
+              </div>
+
+              <div class="field">
+                <label for="location">Where you are based</label>
+                <input id="location" name="location" type="text" placeholder="Town or city" data-required />
+                <span class="err">Please add your town or city.</span>
+              </div>
+
+              <div class="field">
+                <label for="qualification">Most recent course or qualification</label>
+                <input id="qualification" name="qualification" type="text" placeholder="Level 4 software development apprenticeship" data-required />
+                <span class="err">Please tell us what you most recently completed.</span>
+              </div>
+
+              <div class="field">
+                <label for="provider">Where you completed it</label>
+                <input id="provider" name="provider" type="text" placeholder="Manchester College, Northcoders, etc." data-required />
+                <span class="err">Please add the provider, college or university.</span>
+              </div>
+
+              <div class="field full">
+                <label for="skills">Skills you would say you are comfortable with</label>
+                <input id="skills" name="skills" type="text" placeholder="HTML, CSS, JavaScript, Git, a framework or two" data-required />
+                <span class="hint">A short list is fine. We are not expecting an essay.</span>
+                <span class="err">Please list a few skills.</span>
+              </div>
+
+              <div class="field full">
+                <label for="portfolio">Portfolio or project link (optional)</label>
+                <input id="portfolio" name="portfolio" type="url" placeholder="https://" />
+                <span class="hint">A GitHub profile, a personal site or a deployed project all work.</span>
+              </div>
+
+              <div class="field full">
+                <label for="why">Why web development?</label>
+                <textarea id="why" name="why" data-required placeholder="A few sentences about what drew you in and what you want to learn next."></textarea>
+                <span class="err">Please write a few sentences for us.</span>
+              </div>
+
+              <div class="field full">
+                <label for="start">When could you start?</label>
+                <input id="start" name="start" type="text" placeholder="Early September, four weeks notice, immediately" data-required />
+                <span class="err">Please give us a rough start date.</span>
+              </div>
+
+              <div class="field full">
+                <div class="checkbox-row">
+                  <input id="consent" name="consent" type="checkbox" />
+                  <label for="consent" style="font-family: inherit; font-size: 0.92rem; letter-spacing: 0; text-transform: none; color: var(--ink-2); margin-bottom: 0;">I am happy for Hot Beans Web to keep my details on file for this role and to contact me about it. We will not pass them on to anyone else.</label>
+                </div>
+                <span class="err">Please tick the box so we can hold your details.</span>
+              </div>
+
+            </div>
+
+            <div class="form-actions">
+              <span class="muted" style="font-size: 0.86rem;">Required fields are unmarked. Optional fields are labelled.</span>
+              <button type="submit" class="btn btn-primary">Send application <span class="arrow" aria-hidden="true">&rarr;</span></button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div>
+        <div class="brand">
+          <img src="assets/logo.png" alt="" />
+          <span>Hot Beans Web</span>
+        </div>
+        <p>Stevenson Square, Manchester M1 1FB.<br>An independent web studio since 2014.</p>
+      </div>
+      <div class="footer-links">
+        <a href="about.html">About</a>
+        <a href="trainees.html">Trainees</a>
+        <a href="jobs.html">Jobs</a>
+        <a href="courses.html">Courses</a>
+        <a href="apply.html">Apply</a>
+      </div>
+      <div class="footer-meta">&copy; 2026 Hot Beans Web Ltd</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    (function () {
+      const params = new URLSearchParams(window.location.search);
+      const role = params.get("role");
+      if (role) {
+        const select = document.getElementById("role");
+        if (select && [...select.options].some(o => o.value === role)) {
+          select.value = role;
+        }
+      }
+    })();
+  </script>
+</body>
+</html>
